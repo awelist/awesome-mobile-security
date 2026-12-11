@@ -92,6 +92,7 @@ Tools for identifying and testing security vulnerabilities.
 - [Drozer](https://github.com/FSecureLABS/drozer) — Security testing framework for Android.
 - [Needle](https://github.com/mwrlabs/needle) — Security testing framework for iOS apps.
 - [Burp Suite](https://portswigger.net/burp) — Web and mobile application security testing platform.
+- [App Review Checker](https://app-review-checker.com/) — Static analysis of .ipa, .apk and .aab builds for exported components, debuggable builds, ATS settings and permission issues.
 
 ## Monitoring & Runtime Protection
 
