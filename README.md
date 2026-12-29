@@ -1,27 +1,26 @@
-# Awesome Mobile Security [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Mobile Security
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Security Standards & Guidelines](#security-standards-guidelines)
+- [Secure Storage](#secure-storage)
+- [Authentication & Identity](#authentication-identity)
+- [Network Security](#network-security)
+- [App Hardening & Protection](#app-hardening-protection)
+- [Reverse Engineering & Analysis](#reverse-engineering-analysis)
+- [Vulnerability Scanning & Testing](#vulnerability-scanning-testing)
+- [Monitoring & Runtime Protection](#monitoring-runtime-protection)
+- [Privacy & Data Protection](#privacy-data-protection)
+- [Learning & Resources](#learning-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, frameworks, practices, and resources for mobile security — covering secure storage, app hardening, reverse engineering protection, authentication, and privacy across iOS and Android.
-
-## Contents
-
-- [Security Standards & Guidelines](#security-standards--guidelines)
-- [Secure Storage](#secure-storage)
-- [Authentication & Identity](#authentication--identity)
-- [Network Security](#network-security)
-- [App Hardening & Protection](#app-hardening--protection)
-- [Reverse Engineering & Analysis](#reverse-engineering--analysis)
-- [Vulnerability Scanning & Testing](#vulnerability-scanning--testing)
-- [Monitoring & Runtime Protection](#monitoring--runtime-protection)
-- [Privacy & Data Protection](#privacy--data-protection)
-- [Learning & Resources](#learning--resources)
 
 ## Security Standards & Guidelines
 
@@ -129,7 +128,7 @@ Educational materials and references for mobile security.
 - [Awesome Cybersecurity](https://github.com/brandonhimpfen/awesome-cybersecurity) — General security tools and frameworks.
 - [Awesome Privacy](https://github.com/brandonhimpfen/awesome-privacy) — Privacy tools and resources.
 - [Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops) — DevOps tools and practices.
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.
@@ -138,6 +137,6 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
